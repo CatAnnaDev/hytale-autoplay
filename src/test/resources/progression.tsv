@@ -1,0 +1,359 @@
+bench	Bench_Armour	Armor_Bench	-	Ingredient_Bar_Copper:20 Ingredient_Bone_Fragment:20 Ingredient_Leather_Medium:20 Wood_Azure_Trunk:100|Ingredient_Bar_Thorium:25 Ingredient_Bar_Cobalt:25 Ingredient_Fabric_Scrap_Shadoweave:40 Ingredient_Chitin_Sturdy:40 Ingredient_Voidheart:3
+bench	Bench_Furnace	Furnace	fuel	Ingredient_Bar_Copper:5 Ingredient_Bar_Iron:5 Ingredient_Bar_Thorium:5 Ingredient_Bar_Cobalt:5
+bench	Bench_Tannery	Tannery	-	Ingredient_Leather_Light:5 Ingredient_Leather_Medium:5 Ingredient_Leather_Heavy:5 Ingredient_Chitin_Sturdy:5
+bench	Bench_Weapon	Weapon_Bench	-	Ingredient_Bar_Iron:20 Ingredient_Leather_Light:30 Ingredient_Fabric_Scrap_Linen:30 Ingredient_Sac_Venom:15|Ingredient_Bar_Thorium:25 Ingredient_Bar_Cobalt:25 Ingredient_Fire_Essence:20 Ingredient_Ice_Essence:40 Ingredient_Void_Essence:100
+bench	Bench_WorkBench	Workbench	-	Ingredient_Bar_Copper:30 Ingredient_Bar_Iron:20 Ingredient_Fabric_Scrap_Linen:20|Ingredient_Bar_Thorium:30 Ingredient_Bar_Cobalt:20 Ingredient_Leather_Heavy:30 Ingredient_Fabric_Scrap_Shadoweave:50 Ingredient_Fire_Essence:25
+block	#Rock	0	0	1,2,3,4
+block	#Rubble	0	0	1,2,3,4
+block	#Wood_Trunk	0	0	1,2,3,4
+block	Ingredient_Bone_Fragment	3	0	1,2,3,4
+block	Ingredient_Fibre	79	0	1,2,3,4
+block	Ingredient_Hide_Light	25	0	1,2,3,4
+block	Ingredient_Stick	30	0	1,2,3,4
+block	Ore_Adamantite	1	4	4
+block	Ore_Cobalt	2	0	3
+block	Ore_Copper	3	0	1,2,3
+block	Ore_Iron	6	0	1,2,3,4
+block	Ore_Thorium	2	0	2
+block	Wood_Azure_Trunk	2	0	1
+game	Antelope	wild	2	Ingredient_Hide_Light:1.50
+game	Armadillo	wild	2	Ingredient_Chitin_Sturdy:1.00
+game	Bear_Grizzly	wild	1,3	Ingredient_Hide_Heavy:1.50
+game	Bear_Polar	wild	3	Ingredient_Hide_Heavy:2.50
+game	Bear_Voidtaken	wild	-	Ingredient_Void_Essence:3.50
+game	Bison	wild	3	Ingredient_Hide_Medium:2.50
+game	Boar	wild	1,3	Ingredient_Hide_Medium:1.50
+game	Camel	wild	2	Ingredient_Hide_Light:1.50
+game	Chicken	wild	1	Ingredient_Hide_Light:1.50
+game	Chicken_Desert	wild	2	Ingredient_Hide_Light:1.50
+game	Chicken_Undead	foe	4	Ingredient_Hide_Light:1.50
+game	Cow	wild	1,3	Ingredient_Hide_Medium:1.50
+game	Cow_Undead	foe	4	Ingredient_Hide_Light:1.50
+game	Crawler_Void	foe	-	Ingredient_Void_Essence:0.50
+game	Crawler_Void_Anomaly	foe	-	Ingredient_Void_Essence:0.50
+game	Crawler_Void_Surge	foe	-	Ingredient_Void_Essence:0.50
+game	Crocodile	wild	2	Ingredient_Hide_Heavy:2.50
+game	Deer_Doe	wild	-	Ingredient_Hide_Light:1.50
+game	Deer_Stag	wild	1	Ingredient_Hide_Light:1.50
+game	Dungeon_Goblin_Burner	foe	-	Ingredient_Fabric_Scrap_Linen:3.00
+game	Dungeon_Goblin_Burner_Patrol	foe	-	Ingredient_Fabric_Scrap_Linen:3.00
+game	Dungeon_Goblin_Food_Carrier	foe	-	Ingredient_Fabric_Scrap_Linen:3.00
+game	Dungeon_Goblin_Shroom_Carrier	foe	-	Ingredient_Fabric_Scrap_Linen:3.00
+game	Dungeon_Scarak_Broodmother	foe	-	Ingredient_Chitin_Sturdy:5.00 Ingredient_Sac_Venom:2.50
+game	Dungeon_Scarak_Broodmother_Young	foe	-	Ingredient_Chitin_Sturdy:5.00 Ingredient_Sac_Venom:2.50
+game	Dungeon_Scarak_Defender	foe	-	Ingredient_Chitin_Sturdy:2.50
+game	Dungeon_Scarak_Defender_Patrol	foe	-	Ingredient_Chitin_Sturdy:2.50
+game	Dungeon_Scarak_Louse	foe	-	Ingredient_Chitin_Sturdy:0.30
+game	Dungeon_Scarak_Seeker	foe	-	Ingredient_Chitin_Sturdy:0.50 Ingredient_Sac_Venom:0.50
+game	Dungeon_Scarak_Seeker_Patrol	foe	-	Ingredient_Chitin_Sturdy:0.50 Ingredient_Sac_Venom:0.50
+game	Dungeon_Skeleton_Sand_Archer	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Dungeon_Skeleton_Sand_Assassin	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Dungeon_Skeleton_Sand_Mage	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Dungeon_Skeleton_Sand_Soldier	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Emberwulf	wild	4	Ingredient_Fire_Essence:2.50 Ingredient_Hide_Heavy:1.50
+game	Eye_Void	foe	-	Ingredient_Void_Essence:2.50 Ingredient_Voidheart:0.05
+game	Eye_Void_Surge	foe	-	Ingredient_Void_Essence:2.50 Ingredient_Voidheart:0.05
+game	Fen_Stalker	wild	1	Ingredient_Hide_Medium:1.00
+game	Feran_Burrower	foe	-	Ingredient_Bone_Fragment:1.50
+game	Feran_Civilian	foe	-	Ingredient_Bone_Fragment:1.50
+game	Feran_Longtooth	foe	-	Ingredient_Bone_Fragment:1.50
+game	Feran_Sharptooth	foe	-	Ingredient_Bone_Fragment:1.50
+game	Feran_Windwalker	foe	-	Ingredient_Bone_Fragment:2.50
+game	Ghoul	foe	-	Ingredient_Bone_Fragment:2.00 Ingredient_Fabric_Scrap_Linen:2.00
+game	Goat	wild	1	Ingredient_Hide_Light:1.50
+game	Goblin_Gobliterator_Phase3	foe	-	Ingredient_Voidheart:1.00
+game	Goblin_Gobliterator_Phase3_HM	foe	-	Ingredient_Voidheart:1.00
+game	Goblin_Miner	foe	-	Ore_Cobalt:0.04 Ore_Copper:0.75 Ore_Iron:0.40 Ore_Thorium:0.04
+game	Golem_Crystal_Flame	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00
+game	Golem_Firesteel	foe	-	Ingredient_Fire_Essence:3.50
+game	Horse	wild	1	Ingredient_Hide_Medium:1.50
+game	Horse_Skeleton	foe	4	Ingredient_Bone_Fragment:1.50
+game	Horse_Skeleton_Armored	foe	-	Ingredient_Bone_Fragment:1.50
+game	Hound_Bleached	foe	4	Ingredient_Hide_Medium:2.50
+game	Hyena	wild	2	Ingredient_Hide_Medium:1.50
+game	Klops_Miner	foe	-	Ore_Copper:1.12 Ore_Iron:0.38
+game	Klops_Miner_Patrol	foe	-	Ore_Copper:1.12 Ore_Iron:0.38
+game	Leopard_Snow	wild	3	Ingredient_Hide_Medium:1.50
+game	Lizard_Sand	wild	2	Ingredient_Hide_Medium:1.50
+game	Molerat	wild	-	Ingredient_Hide_Light:1.00
+game	Moose_Bull	wild	3	Ingredient_Hide_Medium:1.50
+game	Moose_Cow	wild	-	Ingredient_Hide_Medium:1.50
+game	Mosshorn	wild	1	Ingredient_Hide_Heavy:1.50
+game	Mosshorn_Plain	wild	1	Ingredient_Hide_Heavy:1.50
+game	Mouflon	wild	3	Ingredient_Hide_Light:1.50
+game	Outlander_Berserker	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50
+game	Outlander_Brute	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50
+game	Outlander_Cultist	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50 Ingredient_Void_Essence:1.50
+game	Outlander_Hunter	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50
+game	Outlander_Marauder	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50
+game	Outlander_Peon	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50
+game	Outlander_Priest	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50 Ingredient_Void_Essence:2.50
+game	Outlander_Sorcerer	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50 Ingredient_Void_Essence:2.50
+game	Outlander_Stalker	foe	3	Ingredient_Fabric_Scrap_Shadoweave:2.50
+game	Pig	wild	1	Ingredient_Hide_Light:1.00
+game	Pig_Undead	foe	4	Ingredient_Hide_Light:1.00
+game	Pig_Wild	wild	1,3	Ingredient_Hide_Light:1.00
+game	Rabbit	wild	1,3	Ingredient_Hide_Light:1.00
+game	Ram	wild	2	Ingredient_Hide_Light:1.50
+game	Raptor_Cave	wild	-	Ingredient_Hide_Medium:2.50
+game	Rat	wild	-	Ingredient_Hide_Light:1.00
+game	Rex_Cave	wild	-	Ingredient_Hide_Heavy:2.50
+game	Scarak_Broodmother	foe	-	Ingredient_Chitin_Sturdy:5.00 Ingredient_Sac_Venom:2.50
+game	Scarak_Defender	foe	-	Ingredient_Chitin_Sturdy:2.50
+game	Scarak_Defender_Patrol	foe	-	Ingredient_Chitin_Sturdy:2.50
+game	Scarak_Fighter	foe	-	Ingredient_Chitin_Sturdy:1.50
+game	Scarak_Fighter_Patrol	foe	-	Ingredient_Chitin_Sturdy:1.50
+game	Scarak_Fighter_Royal_Guard	foe	-	Ingredient_Chitin_Sturdy:2.50
+game	Scarak_Louse	foe	-	Ingredient_Chitin_Sturdy:0.30
+game	Scarak_Seeker	foe	2	Ingredient_Chitin_Sturdy:0.50 Ingredient_Sac_Venom:0.50
+game	Scarak_Seeker_Patrol	foe	-	Ingredient_Chitin_Sturdy:0.50 Ingredient_Sac_Venom:0.50
+game	Scorpion	wild	2	Ingredient_Chitin_Sturdy:0.50 Ingredient_Sac_Venom:1.00
+game	Sheep	wild	1	Ingredient_Hide_Light:1.00
+game	Skeleton	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Archer	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:1.00
+game	Skeleton_Archer_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:1.00
+game	Skeleton_Archer_Turret	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:1.00
+game	Skeleton_Archer_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:1.00
+game	Skeleton_Archmage	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:0.75
+game	Skeleton_Archmage_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:0.75
+game	Skeleton_Archmage_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:0.75
+game	Skeleton_Burnt_Alchemist	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Alchemist_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Alchemist_Wander	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Archer	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Archer_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Archer_Wander	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Gunner	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Gunner_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Gunner_Wander	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Knight	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Knight_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Knight_Wander	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Lancer	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Lancer_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Lancer_Wander	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Praetorian	foe	1	Ingredient_Fire_Essence:4.50
+game	Skeleton_Burnt_Praetorian_Patrol	foe	-	Ingredient_Fire_Essence:4.50
+game	Skeleton_Burnt_Praetorian_Wander	foe	1,4	Ingredient_Fire_Essence:4.50
+game	Skeleton_Burnt_Soldier	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Soldier_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Soldier_Wander	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Wizard	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Wizard_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Burnt_Wizard_Wander	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Fighter	foe	1,3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:1.50
+game	Skeleton_Fighter_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:1.50
+game	Skeleton_Fighter_Wander	foe	1,3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:1.50
+game	Skeleton_Frost_Archer	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Archer_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Archer_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Archmage	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:2.50
+game	Skeleton_Frost_Archmage_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:2.50
+game	Skeleton_Frost_Archmage_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:2.50
+game	Skeleton_Frost_Fighter	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Fighter_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Fighter_Wander	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Knight	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Knight_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Knight_Wander	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Mage	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:2.50
+game	Skeleton_Frost_Mage_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:2.50
+game	Skeleton_Frost_Mage_Wander	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:2.50
+game	Skeleton_Frost_Ranger	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Ranger_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Ranger_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Scout	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Scout_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Scout_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Soldier	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Soldier_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Frost_Soldier_Wander	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00 Ingredient_Ice_Essence:1.50
+game	Skeleton_Incandescent_Fighter	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Incandescent_Fighter_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Incandescent_Fighter_Wander	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Incandescent_Footman	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Incandescent_Footman_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Incandescent_Footman_Wander	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Skeleton_Incandescent_Head	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:2.50
+game	Skeleton_Incandescent_Mage	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:2.50
+game	Skeleton_Incandescent_Mage_Patrol	foe	-	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:2.50
+game	Skeleton_Incandescent_Mage_Wander	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:2.50
+game	Skeleton_Knight	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Knight_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Knight_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Mage	foe	1	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Mage_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Mage_Wander	foe	1	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Ranger	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Ranger_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Ranger_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Archer	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Archer_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Archer_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Archmage	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Archmage_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Archmage_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Assassin	foe	2	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Assassin_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Assassin_Wander	foe	2	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Guard	foe	2	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Guard_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Guard_Wander	foe	2	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Mage	foe	2	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Mage_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Mage_Wander	foe	2	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Ranger	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Ranger_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Ranger_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Scout	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Scout_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Scout_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Soldier	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Soldier_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Sand_Soldier_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Scout	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Scout_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Scout_Wander	foe	3	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Soldier	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Soldier_Patrol	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skeleton_Soldier_Wander	foe	-	Ingredient_Bone_Fragment:1.50 Ingredient_Fabric_Scrap_Linen:2.00
+game	Skrill	wild	2	Ingredient_Hide_Light:1.00
+game	Slug_Magma	wild	4	Ingredient_Fire_Essence:1.50 Ingredient_Hide_Medium:1.50
+game	Snail_Frost	wild	3	Ingredient_Ice_Essence:1.50
+game	Snail_Magma	wild	4	Ingredient_Fire_Essence:1.50
+game	Snake_Cobra	wild	3	Ingredient_Sac_Venom:1.00
+game	Snake_Marsh	wild	1	Ingredient_Sac_Venom:1.00
+game	Snake_Rattle	wild	2	Ingredient_Sac_Venom:1.00
+game	Spark_Living	wild	4	Ingredient_Fire_Essence:0.50
+game	Spider	wild	1	Ingredient_Sac_Venom:1.00
+game	Spider_Cave	wild	-	Ingredient_Sac_Venom:1.00
+game	Spider_Cave_Ambush	wild	-	Ingredient_Sac_Venom:1.00
+game	Spirit_Ember	foe	-	Ingredient_Fire_Essence:2.50
+game	Spirit_Frost	foe	-	Ingredient_Ice_Essence:2.50
+game	Tiger_Sabertooth	wild	2	Ingredient_Hide_Medium:1.50
+game	Toad_Rhino	wild	4	Ingredient_Hide_Medium:2.50
+game	Toad_Rhino_Magma	wild	4	Ingredient_Hide_Medium:1.50
+game	Tortoise	wild	2	Ingredient_Chitin_Sturdy:1.50
+game	Trillodon	wild	-	Ingredient_Hide_Heavy:2.50
+game	Trork_Brawler	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Chieftain	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Doctor_Witch	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Guard	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Hunter	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Mauler	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Sentry	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Sentry_Patrol	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Shaman	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Unarmed	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Warrior	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Trork_Warrior_Patrol	foe	-	Ingredient_Fabric_Scrap_Linen:2.00
+game	Turkey	wild	1	Ingredient_Hide_Light:1.00
+game	Turkey_Chick	wild	-	Ingredient_Hide_Light:1.00
+game	Void_Spawn	foe	-	Ingredient_Void_Essence:3.50 Ingredient_Voidheart:1.00
+game	Void_Spawn_Entombed	foe	-	Ingredient_Void_Essence:3.50 Ingredient_Voidheart:1.00
+game	Void_Spawn_Entombed_Anomaly	foe	-	Ingredient_Void_Essence:3.50 Ingredient_Voidheart:1.00
+game	Void_Spawn_Surge	foe	-	Ingredient_Void_Essence:3.50 Ingredient_Voidheart:1.00
+game	Void_Spectre	foe	-	Ingredient_Void_Essence:0.50
+game	Void_Spectre_Static	foe	-	Ingredient_Void_Essence:0.50
+game	Void_Tentacle	foe	-	Ingredient_Void_Essence:0.50
+game	Void_Tentacle_Surge	foe	-	Ingredient_Void_Essence:0.50
+game	Voidtaken_Goblin_Surge	foe	-	Ingredient_Void_Essence:0.50
+game	Warthog	wild	2	Ingredient_Hide_Medium:1.50
+game	Wolf_Black	wild	1	Ingredient_Hide_Medium:1.50
+game	Wolf_Outlander_Priest	foe	-	Ingredient_Hide_Medium:1.50
+game	Wolf_Outlander_Sorcerer	foe	-	Ingredient_Hide_Medium:1.50
+game	Wolf_White	wild	3	Ingredient_Hide_Medium:1.50
+game	Wraith	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:4.00
+game	Yeti	wild	-	Ingredient_Hide_Heavy:3.00 Ingredient_Ice_Essence:2.50
+game	Zombie	foe	-	Ingredient_Fabric_Scrap_Linen:1.50
+game	Zombie_Burnt	foe	4	Ingredient_Fabric_Scrap_Cindercloth:2.00 Ingredient_Fire_Essence:1.50
+game	Zombie_Frost	foe	-	Ingredient_Fabric_Scrap_Linen:1.50
+game	Zombie_Sand	foe	-	Ingredient_Fabric_Scrap_Linen:1.50
+pick	Tool_Pickaxe_Adamantite	4
+pick	Tool_Pickaxe_Cobalt	4
+pick	Tool_Pickaxe_Copper	0
+pick	Tool_Pickaxe_Crude	0
+pick	Tool_Pickaxe_Iron	0
+pick	Tool_Pickaxe_Thorium	4
+recipe	Armor_Adamantite_Chest	1	Armor_Bench	Crafting	3	3	Ingredient_Bar_Adamantite:28 Ingredient_Leather_Heavy:8 Ingredient_Fabric_Scrap_Cindercloth:7
+recipe	Armor_Adamantite_Hands	1	Armor_Bench	Crafting	3	3	Ingredient_Bar_Adamantite:12 Ingredient_Leather_Heavy:4 Ingredient_Fabric_Scrap_Cindercloth:3
+recipe	Armor_Adamantite_Head	1	Armor_Bench	Crafting	3	3	Ingredient_Bar_Adamantite:15 Ingredient_Leather_Heavy:5 Ingredient_Fabric_Scrap_Cindercloth:4
+recipe	Armor_Adamantite_Legs	1	Armor_Bench	Crafting	3	3	Ingredient_Bar_Adamantite:22 Ingredient_Leather_Heavy:7 Ingredient_Fabric_Scrap_Cindercloth:6
+recipe	Armor_Cobalt_Chest	1	Armor_Bench	Crafting	2	3	Ingredient_Bar_Cobalt:24 Ingredient_Leather_Heavy:7 Ingredient_Fabric_Scrap_Shadoweave:7
+recipe	Armor_Cobalt_Hands	1	Armor_Bench	Crafting	2	3	Ingredient_Bar_Cobalt:8 Ingredient_Leather_Heavy:3 Ingredient_Fabric_Scrap_Shadoweave:3
+recipe	Armor_Cobalt_Head	1	Armor_Bench	Crafting	2	3	Ingredient_Bar_Cobalt:12 Ingredient_Leather_Heavy:4 Ingredient_Fabric_Scrap_Shadoweave:4
+recipe	Armor_Cobalt_Legs	1	Armor_Bench	Crafting	2	3	Ingredient_Bar_Cobalt:18 Ingredient_Leather_Heavy:6 Ingredient_Fabric_Scrap_Shadoweave:6
+recipe	Armor_Copper_Chest	1	Armor_Bench	Crafting	1	3	Ingredient_Bar_Copper:11 Ingredient_Fibre:4
+recipe	Armor_Copper_Hands	1	Armor_Bench	Crafting	1	3	Ingredient_Bar_Copper:5 Ingredient_Fibre:1
+recipe	Armor_Copper_Head	1	Armor_Bench	Crafting	1	3	Ingredient_Bar_Copper:6 Ingredient_Fibre:2
+recipe	Armor_Copper_Legs	1	Armor_Bench	Crafting	1	3	Ingredient_Bar_Copper:9 Ingredient_Fibre:3
+recipe	Armor_Iron_Chest	1	Armor_Bench	Crafting	1	3	Ingredient_Bar_Iron:16 Ingredient_Leather_Light:7 Ingredient_Fabric_Scrap_Linen:6
+recipe	Armor_Iron_Hands	1	Armor_Bench	Crafting	1	3	Ingredient_Bar_Iron:7 Ingredient_Leather_Light:3 Ingredient_Fabric_Scrap_Linen:3
+recipe	Armor_Iron_Head	1	Armor_Bench	Crafting	1	3	Ingredient_Bar_Iron:9 Ingredient_Leather_Light:4 Ingredient_Fabric_Scrap_Linen:3
+recipe	Armor_Iron_Legs	1	Armor_Bench	Crafting	1	3	Ingredient_Bar_Iron:13 Ingredient_Leather_Light:6 Ingredient_Fabric_Scrap_Linen:4
+recipe	Armor_Thorium_Chest	1	Armor_Bench	Crafting	2	3	Ingredient_Bar_Thorium:20 Ingredient_Leather_Medium:7 Ingredient_Fabric_Scrap_Linen:7 Ingredient_Sac_Venom:4
+recipe	Armor_Thorium_Hands	1	Armor_Bench	Crafting	2	3	Ingredient_Bar_Thorium:9 Ingredient_Leather_Medium:3 Ingredient_Fabric_Scrap_Linen:3 Ingredient_Sac_Venom:1
+recipe	Armor_Thorium_Head	1	Armor_Bench	Crafting	2	3	Ingredient_Bar_Thorium:11 Ingredient_Leather_Medium:4 Ingredient_Fabric_Scrap_Linen:4 Ingredient_Sac_Venom:2
+recipe	Armor_Thorium_Legs	1	Armor_Bench	Crafting	2	3	Ingredient_Bar_Thorium:15 Ingredient_Leather_Medium:6 Ingredient_Fabric_Scrap_Linen:6 Ingredient_Sac_Venom:3
+recipe	Bench_Armour	1	Workbench	Crafting	1	3	Ingredient_Bar_Copper:2 #Wood_Trunk:10 #Rock:5
+recipe	Bench_Furnace	1	Workbench	Crafting	1	3	#Wood_Trunk:6 #Rock:6
+recipe	Bench_Tannery	1	Workbench	Crafting	1	3	#Wood_Trunk:6 #Rock:3 Ingredient_Hide_Light:3
+recipe	Bench_Weapon	1	Workbench	Crafting	1	3	Ingredient_Bar_Copper:2 #Wood_Trunk:10 #Rock:5
+recipe	Bench_WorkBench	1	-	Crafting	1	0	#Wood_Trunk:4 #Rock:3
+recipe	Ingredient_Bar_Adamantite	1	Furnace	Processing	1	20	Ore_Adamantite:1
+recipe	Ingredient_Bar_Cobalt	1	Furnace	Processing	1	18	Ore_Cobalt:1
+recipe	Ingredient_Bar_Copper	1	Furnace	Processing	1	10	Ore_Copper:1
+recipe	Ingredient_Bar_Iron	1	Furnace	Processing	1	14	Ore_Iron:1
+recipe	Ingredient_Bar_Thorium	1	Furnace	Processing	1	18	Ore_Thorium:1
+recipe	Ingredient_Leather_Heavy	1	Tannery	Processing	1	40	Ingredient_Hide_Heavy:1
+recipe	Ingredient_Leather_Light	1	Tannery	Processing	1	20	Ingredient_Hide_Light:1
+recipe	Ingredient_Leather_Medium	1	Tannery	Processing	1	30	Ingredient_Hide_Medium:1
+recipe	Tool_Hatchet_Adamantite	1	Workbench	Crafting	3	4.5	Ingredient_Bar_Adamantite:8 Ingredient_Leather_Heavy:3 Ingredient_Fabric_Scrap_Cindercloth:4
+recipe	Tool_Hatchet_Cobalt	1	Workbench	Crafting	2	4	Ingredient_Bar_Cobalt:7 Ingredient_Leather_Heavy:2 Ingredient_Fabric_Scrap_Shadoweave:4
+recipe	Tool_Hatchet_Copper	1	Workbench	Crafting	1	3	Ingredient_Bar_Copper:3 #Wood_Trunk:6 Ingredient_Fibre:3
+recipe	Tool_Hatchet_Crude	1	-	Crafting	1	0	#Rubble:2 Ingredient_Fibre:2 Ingredient_Stick:2
+recipe	Tool_Hatchet_Iron	1	Workbench	Crafting	1	3.5	Ingredient_Bar_Iron:5 Ingredient_Leather_Light:2 Ingredient_Fabric_Scrap_Linen:2
+recipe	Tool_Hatchet_Thorium	1	Workbench	Crafting	2	4	Ingredient_Bar_Thorium:6 Ingredient_Leather_Medium:2 Ingredient_Fabric_Scrap_Linen:3
+recipe	Tool_Pickaxe_Adamantite	1	Workbench	Crafting	3	4.5	Ingredient_Bar_Adamantite:8 Ingredient_Leather_Heavy:3 Ingredient_Fabric_Scrap_Cindercloth:4
+recipe	Tool_Pickaxe_Cobalt	1	Workbench	Crafting	2	4	Ingredient_Bar_Cobalt:7 Ingredient_Leather_Heavy:2 Ingredient_Fabric_Scrap_Shadoweave:4
+recipe	Tool_Pickaxe_Copper	1	Workbench	Crafting	1	3	Ingredient_Bar_Copper:3 #Wood_Trunk:6 Ingredient_Fibre:1
+recipe	Tool_Pickaxe_Crude	1	-	Crafting	1	0	#Rubble:2 Ingredient_Fibre:2 Ingredient_Stick:2
+recipe	Tool_Pickaxe_Iron	1	Workbench	Crafting	1	3.5	Ingredient_Bar_Iron:5 Ingredient_Leather_Light:2 Ingredient_Fabric_Scrap_Linen:2
+recipe	Tool_Pickaxe_Thorium	1	Workbench	Crafting	2	4	Ingredient_Bar_Thorium:6 Ingredient_Leather_Medium:2 Ingredient_Fabric_Scrap_Linen:3
+recipe	Tool_Repair_Kit_Iron	1	Workbench	Crafting	1	1	Ingredient_Fabric_Scrap_Linen:2 Ingredient_Bar_Iron:1 Ingredient_Leather_Light:1
+recipe	Upgrade_Backpack_1	1	Workbench	Crafting	1	2	Ingredient_Bar_Iron:8 Ingredient_Leather_Medium:8
+recipe	Upgrade_Backpack_2	1	Workbench	Crafting	2	2	Ingredient_Fabric_Scrap_Cindercloth:40 Ingredient_Bar_Cobalt:8 Ingredient_Leather_Heavy:24
+recipe	Weapon_Arrow_Crude	4	Workbench	Crafting	1	0	Ingredient_Stick:4 #Rubble:1
+recipe	Weapon_Crossbow_Iron	1	Weapon_Bench	Crafting	1	3.5	Ingredient_Fabric_Scrap_Linen:3 Ingredient_Leather_Light:4 Ingredient_Bar_Iron:6
+recipe	Weapon_Daggers_Adamantite	1	Weapon_Bench	Crafting	3	4.5	Ingredient_Bar_Adamantite:9 Ingredient_Leather_Heavy:3 Ingredient_Fabric_Scrap_Cindercloth:3
+recipe	Weapon_Daggers_Cobalt	1	Weapon_Bench	Crafting	2	4	Ingredient_Bar_Cobalt:8 Ingredient_Leather_Heavy:2 Ingredient_Fabric_Scrap_Shadoweave:3
+recipe	Weapon_Daggers_Copper	1	Weapon_Bench	Crafting	1	3	Ingredient_Fibre:3 #Wood_Trunk:3 Ingredient_Bar_Copper:4
+recipe	Weapon_Daggers_Crude	1	Workbench	Crafting	1	0	#Rubble:3 Ingredient_Fibre:2 Ingredient_Stick:2
+recipe	Weapon_Daggers_Iron	1	Weapon_Bench	Crafting	1	3.5	Ingredient_Bar_Iron:4 Ingredient_Leather_Light:2 Ingredient_Fabric_Scrap_Linen:3
+recipe	Weapon_Daggers_Thorium	1	Weapon_Bench	Crafting	2	4	Ingredient_Bar_Thorium:6 Ingredient_Leather_Medium:2 Ingredient_Fabric_Scrap_Linen:3
+recipe	Weapon_Shortbow_Adamantite	1	Weapon_Bench	Crafting	3	4.5	Ingredient_Bar_Adamantite:11 Ingredient_Leather_Heavy:3 Ingredient_Fabric_Scrap_Cindercloth:3
+recipe	Weapon_Shortbow_Cobalt	1	Weapon_Bench	Crafting	2	4	Ingredient_Bar_Cobalt:10 Ingredient_Leather_Heavy:2 Ingredient_Fabric_Scrap_Shadoweave:3
+recipe	Weapon_Shortbow_Copper	1	Weapon_Bench	Crafting	1	3	Ingredient_Bar_Copper:4 #Wood_Trunk:4 Ingredient_Fibre:6
+recipe	Weapon_Shortbow_Crude	1	Workbench	Crafting	1	0	Ingredient_Stick:4 Ingredient_Fibre:6
+recipe	Weapon_Shortbow_Iron	1	Weapon_Bench	Crafting	1	3.5	Ingredient_Bar_Iron:6 Ingredient_Leather_Light:2 Ingredient_Fabric_Scrap_Linen:3
+recipe	Weapon_Shortbow_Thorium	1	Weapon_Bench	Crafting	2	4	Ingredient_Bar_Thorium:8 Ingredient_Leather_Medium:2 Ingredient_Fabric_Scrap_Linen:3
+recipe	Weapon_Sword_Adamantite	1	Weapon_Bench	Crafting	3	4.5	Ingredient_Bar_Adamantite:11 Ingredient_Leather_Heavy:4 Ingredient_Fabric_Scrap_Cindercloth:3
+recipe	Weapon_Sword_Cobalt	1	Weapon_Bench	Crafting	2	4	Ingredient_Bar_Cobalt:10 Ingredient_Leather_Heavy:3 Ingredient_Fabric_Scrap_Shadoweave:3
+recipe	Weapon_Sword_Copper	1	Weapon_Bench	Crafting	1	3	Ingredient_Bar_Copper:4 #Wood_Trunk:4 Ingredient_Fibre:3
+recipe	Weapon_Sword_Crude	1	-	Crafting	1	0	#Rubble:2 Ingredient_Fibre:2 Ingredient_Stick:2
+recipe	Weapon_Sword_Iron	1	Weapon_Bench	Crafting	1	3.5	Ingredient_Bar_Iron:6 Ingredient_Leather_Light:3 Ingredient_Fabric_Scrap_Linen:3
+recipe	Weapon_Sword_Thorium	1	Weapon_Bench	Crafting	2	4	Ingredient_Bar_Thorium:8 Ingredient_Leather_Medium:3 Ingredient_Fabric_Scrap_Linen:3
+stack	Bench_Armour	1
+stack	Bench_Furnace	1
+stack	Bench_Tannery	1
+stack	Bench_Weapon	1
+stack	Bench_WorkBench	1
+stack	Ore_Adamantite	25
+stack	Ore_Cobalt	25
+stack	Ore_Copper	25
+stack	Ore_Iron	25
+stack	Ore_Thorium	25
+stack	Tool_Repair_Kit_Iron	25
+stack	Upgrade_Backpack_1	1
+stack	Upgrade_Backpack_2	1
+stack	Weapon_Arrow_Crude	100

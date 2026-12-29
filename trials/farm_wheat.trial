@@ -1,0 +1,12 @@
+about ble mur a recolter
+limit 60
+hour 12
+fill 6 -1 -2 8 -1 2 Soil_Dirt_Tilled
+fill 6 0 -2 8 0 2 Plant_Crop_Wheat_Block_Eternal
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+expect have Plant_Crop_Wheat_Item >= 1
+forbid death

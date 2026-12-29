@@ -1,0 +1,11 @@
+about casse tout le filon puis ramasse tout
+limit 70
+hour 12
+fill 7 0 -2 7 2 2 Ore_Iron_Stone
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+expect blocks Ore_Iron* 7 0 -2 7 2 2 <= 0
+expect litter <= 0
+expect have Ore_Iron* >= 15
+forbid death

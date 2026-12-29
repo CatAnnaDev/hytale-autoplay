@@ -1,0 +1,15 @@
+about coffre en haut de marches pleines
+limit 40
+hour 12
+fill 5 0 -2 5 0 2 Rock_Stone
+fill 6 0 -2 6 1 2 Rock_Stone
+fill 7 0 -2 7 2 2 Rock_Stone
+fill 8 0 -2 8 3 2 Rock_Stone
+fill 9 0 -2 9 4 2 Rock_Stone
+fill 10 0 -2 13 4 2 Rock_Stone
+chest 12 5 0 Ingredient_Bar_Iron=6
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+expect have Ingredient_Bar_Iron >= 6
+forbid death

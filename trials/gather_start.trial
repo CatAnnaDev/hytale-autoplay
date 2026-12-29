@@ -1,0 +1,17 @@
+about mains vides, arbre et cailloux
+limit 150
+hour 12
+prefab 9 0 6 Orbis/Trees/Oak/Stage_2/Oak_Stage2_001
+block 4 0 -3 Rubble_Stone
+block 5 0 -5 Rubble_Stone
+block 7 0 -4 Rubble_Stone
+block 3 0 -6 Rubble_Stone
+block 6 0 -7 Rubble_Stone
+block 8 0 -6 Rubble_Stone
+block -4 0 -3 Wood_Sticks
+block -5 0 -5 Wood_Sticks
+block -7 0 -4 Wood_Sticks
+block -3 0 -6 Wood_Sticks
+expect have Tool_Hatchet_Crude >= 1
+expect have Tool_Pickaxe_Crude >= 1
+forbid death

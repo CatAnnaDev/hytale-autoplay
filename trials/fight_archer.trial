@@ -1,0 +1,17 @@
+about un archer derriere un muret
+limit 60
+hour 12
+fill 6 0 -2 6 2 2 Rock_Stone_Cobble
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+give Armor_Iron_Head
+give Armor_Iron_Chest
+give Armor_Iron_Hands
+give Armor_Iron_Legs
+spawn Skeleton_Archer 14 0 0
+expect alive Skeleton_Archer >= 1
+expect alive Skeleton_Archer <= 0
+forbid death

@@ -1,0 +1,16 @@
+about armurerie et lingots
+limit 90
+hour 12
+block 5 0 3 Bench_Armour
+block 5 0 -3 Bench_WorkBench
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+give Ingredient_Bar_Iron 60
+give Ingredient_Leather_Light 30
+give Ingredient_Leather_Medium 30
+give Ingredient_Fabric_Scrap_Linen 30
+expect have Armor_Iron_* >= 1
+forbid death

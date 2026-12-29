@@ -1,0 +1,12 @@
+about four pose, minerai et bois en sac
+limit 110
+hour 12
+block 5 0 3 Bench_Furnace
+block 5 0 -3 Bench_WorkBench
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+give Ore_Iron 20
+give Wood_Oak_Trunk 20
+expect have Ingredient_Bar_Iron >= 5
+forbid death

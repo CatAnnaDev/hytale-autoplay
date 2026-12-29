@@ -1,0 +1,20 @@
+about agresse en plein minage, puis reprend le filon
+limit 90
+hour 12
+fill 7 0 -2 7 2 2 Ore_Iron_Stone
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+give Armor_Iron_Head
+give Armor_Iron_Chest
+give Armor_Iron_Hands
+give Armor_Iron_Legs
+expect blocks Ore_Iron* 7 0 -2 7 2 2 <= 13
+after 0 spawn Wolf_Black -9 0 2
+after 0 spawn Wolf_Black -9 0 -2
+expect alive Wolf_Black >= 2
+expect alive Wolf_Black <= 0
+expect blocks Ore_Iron* 7 0 -2 7 2 2 <= 0
+forbid death

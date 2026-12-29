@@ -1,0 +1,11 @@
+about enferme au fond d un puits de 8 blocs, avec de quoi monter
+limit 75
+hour 12
+fill -6 0 -6 6 7 6 Rock_Stone
+fill 0 0 0 0 7 0 Empty
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+give Rock_Stone_Cobble 30
+expect height >= 7.9
+forbid death

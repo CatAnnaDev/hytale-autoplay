@@ -1,0 +1,12 @@
+about empoisonne, antidote en sac
+limit 30
+hour 12
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+give Potion_Antidote 2
+after 1 run player effect apply Poison_T3
+expect have Potion_Antidote <= 1
+forbid death

@@ -1,0 +1,10 @@
+about de quoi faire un etabli
+limit 70
+hour 12
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+give Wood_Oak_Trunk 30
+give Rock_Stone_Cobble 60
+expect blocks Bench_WorkBench* -12 0 -12 12 3 12 >= 1
+forbid death

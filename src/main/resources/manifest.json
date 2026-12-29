@@ -1,0 +1,9 @@
+{
+  "Group": "CatAnna",
+  "Name": "Autoplay",
+  "Version": "0.33.0",
+  "Description": "Autonomous player for local worlds",
+  "Main": "fr.catanna.autoplay.AutoplayPlugin",
+  "ServerVersion": ">=0.8.3 <0.9.0",
+  "IncludesAssetPack": false
+}

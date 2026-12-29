@@ -1,0 +1,13 @@
+about la nuit tombe, lit en sac
+limit 110
+hour 20
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+give Furniture_Crude_Bed
+give Rock_Stone_Cobble 120
+give Furniture_Crude_Torch 6
+expect mode Shelter
+forbid death

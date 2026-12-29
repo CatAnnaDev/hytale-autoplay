@@ -1,0 +1,14 @@
+about blesse, nourriture en sac
+limit 30
+hour 12
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+give Food_Kebab_Meat 4
+after 1 run player stats set Health 50
+expect health <= 60
+expect have Food_Kebab_Meat <= 3
+expect health >= 70
+forbid death

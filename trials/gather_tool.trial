@@ -1,0 +1,10 @@
+about cobalt hors de portee d une pioche en cuivre
+limit 30
+hour 12
+fill 7 0 -1 7 1 1 Ore_Cobalt_Slate
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+expect seconds >= 25
+forbid blocks Ore_Cobalt* 7 0 -1 7 1 1 <= 5
+forbid death

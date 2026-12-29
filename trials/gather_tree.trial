@@ -1,0 +1,11 @@
+about un chene entier, sans rien laisser au sol
+limit 90
+hour 12
+prefab 9 0 0 Orbis/Trees/Oak/Stage_2/Oak_Stage2_001
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+expect have Wood_* >= 6
+expect blocks Wood_Oak_Trunk* -2 0 -10 20 25 10 <= 0
+expect litter <= 0
+forbid death

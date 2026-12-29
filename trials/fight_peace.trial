@@ -1,0 +1,17 @@
+about un lapin ne merite pas un combat
+limit 25
+hour 12
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+give Armor_Iron_Head
+give Armor_Iron_Chest
+give Armor_Iron_Hands
+give Armor_Iron_Legs
+give Food_Kebab_Meat 20
+spawn Bunny 6 0 0
+expect seconds >= 20
+forbid alive Bunny <= 0
+forbid death

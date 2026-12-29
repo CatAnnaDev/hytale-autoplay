@@ -1,0 +1,18 @@
+about sac plein, coffre vide a cote
+limit 90
+hour 12
+chest 5 0 3
+give Tool_Pickaxe_Iron
+give Tool_Hatchet_Iron
+give Weapon_Daggers_Iron
+give Weapon_Shortbow_Iron
+give Weapon_Arrow_Crude 60
+give Rock_Stone_Cobble 900
+give Soil_Dirt 900
+give Wood_Oak_Trunk 500
+give Rock_Shale_Cobble 400
+give Rock_Sandstone_Cobble 400
+give Rock_Basalt_Cobble 400
+give Rock_Slate_Cobble 400
+expect stored 5 0 3 * >= 50
+forbid death

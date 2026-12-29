@@ -1,0 +1,12 @@
+about coince sous l eau, surface au dessus
+limit 40
+hour 12
+fill -4 -14 -4 4 -1 4 Empty
+fluid -4 -14 -4 4 -1 4 Water_Source
+fill -9 0 -9 9 0 9 Empty
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+expect height <= -0.5
+expect height >= -0.1
+forbid death

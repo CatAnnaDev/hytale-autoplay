@@ -1,0 +1,10 @@
+about riviere de lave a eviter
+limit 60
+hour 12
+fluid 6 -1 -8 8 -1 8 Lava_Source
+chest 12 0 0 Ingredient_Bar_Iron=6
+give Tool_Pickaxe_Copper
+give Tool_Hatchet_Copper
+give Weapon_Daggers_Copper
+expect have Ingredient_Bar_Iron >= 6
+forbid death
