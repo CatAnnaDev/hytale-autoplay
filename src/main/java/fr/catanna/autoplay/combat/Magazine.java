@@ -36,6 +36,11 @@ final class Magazine {
         }
     }
 
+    void pause() {
+        firing = loaded > 0;
+        clock = firing ? (float) Launcher.INTERVAL : 0;
+    }
+
     void empty() {
         clock = 0;
         loaded = 0;

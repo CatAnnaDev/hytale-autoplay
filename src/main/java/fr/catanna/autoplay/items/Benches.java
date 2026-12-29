@@ -17,6 +17,7 @@ import fr.catanna.autoplay.world.Chronicle;
 import fr.catanna.autoplay.world.Self;
 import java.util.Set;
 import java.util.function.Predicate;
+import org.joml.RoundingMode;
 import org.joml.Vector3i;
 
 public final class Benches implements Workstations {
@@ -26,7 +27,7 @@ public final class Benches implements Workstations {
     private static final String HEARTH = "Campfire";
     private static final double HEARTH_RANGE = 24;
     private static final double PRECIOUS_RANGE = 350;
-    private static final Set<String> PRECIOUS = Set.of("Tannery", Apothecary.STATION);
+    private static final double HOMING_RANGE = 800;
     private static final long RESCAN_NANOS = 5_000_000_000L;
     private static final long GRADING_NANOS = 1_000_000_000L;
 
@@ -46,13 +47,19 @@ public final class Benches implements Workstations {
     @Override
     public Vector3i locate(Self self, String station, int tier) {
         refresh(self, station);
-        return records.nearest(station, tier, self.position(), range(station, tier), place -> tier > 1
-            || records.based(place) || self.position().distance(place.x, place.y, place.z) <= Satchel.ASTRAY);
+        return records.nearest(station, tier, self.position(), range(station, tier),
+            place -> records.based(place)
+            || tier <= 1 && self.position().distance(place.x, place.y, place.z) <= Satchel.ASTRAY);
     }
 
     static double range(String station, int tier) {
-        return tier > 1 ? Double.POSITIVE_INFINITY : PRECIOUS.contains(station) ? PRECIOUS_RANGE
-            : HEARTH.equals(station) ? HEARTH_RANGE : USEFUL_RANGE;
+        return tier > 1 ? Double.POSITIVE_INFINITY : Apothecary.STATION.equals(station) ? PRECIOUS_RANGE
+            : HEARTH.equals(station) ? HEARTH_RANGE : Step.PORTABLE.contains(station) ? USEFUL_RANGE : HOMING_RANGE;
+    }
+
+    @Override
+    public boolean home(Self self) {
+        return records.based(new Vector3i(self.position(), RoundingMode.FLOOR));
     }
 
     private void refresh(Self self, String station) {
@@ -107,7 +114,7 @@ public final class Benches implements Workstations {
     @Override
     public int level(Self self, String station) {
         refresh(self, station);
-        return records.tier(station);
+        return records.rank(station);
     }
 
     @Override

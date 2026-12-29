@@ -38,7 +38,7 @@ public final class Apothecary {
                     wider.addFirst(brew.items.getLast());
                 }
             }
-        } else if (supplies.level(WORKBENCH) >= WORKBENCH_LEVEL && !supplies.owns(BENCH)) {
+        } else if (supplies.level(WORKBENCH) >= WORKBENCH_LEVEL && !supplies.owns(BENCH) && supplies.home()) {
             wider.addFirst(BENCH);
         }
         return wider;
@@ -55,7 +55,7 @@ public final class Apothecary {
 
     static Plan restock(Planner planner, Supplies supplies, double workbench, double station) {
         if (!supplies.placed(STATION)) {
-            return workbench <= ERRAND && supplies.level(WORKBENCH) >= WORKBENCH_LEVEL
+            return workbench <= ERRAND && supplies.home() && supplies.level(WORKBENCH) >= WORKBENCH_LEVEL
                 ? install(planner, supplies, workbench) : null;
         }
         if (station > ERRAND) {

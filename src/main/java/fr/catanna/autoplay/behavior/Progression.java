@@ -24,6 +24,7 @@ final class Progression implements Behavior {
     private static final float SETTLING_SECONDS = 1;
     private static final int ADVENTURE_TIER = 1;
     private static final double TREK = 300;
+    private static final double YARD = 56;
 
     private final Kit kit;
     private final Seeker seeker;
@@ -145,7 +146,7 @@ final class Progression implements Behavior {
         List<Step.Gather> lacking = reserves.lacking(plan.step());
         if (!lacking.isEmpty()) {
             kit.voice().plan(self, plan);
-            return haul.fetch(self, lacking);
+            return strays.tidy(self) || haul.fetch(self, lacking);
         }
         return perform(self, almanac, plan);
     }
@@ -209,7 +210,14 @@ final class Progression implements Behavior {
 
     private boolean work(Self self, Step step, String thought) {
         Vector3i bench = workshop.bench(self, step);
-        if (bench != null && self.position().distance(bench.x, bench.y, bench.z) > TREK) {
+        boolean homeward = step instanceof Step.Place place && place.rooted()
+            || step instanceof Step.Upgrade && bench == null;
+        bench = homeward ? kit.records().hearth() : bench;
+        double limit = homeward ? YARD : TREK;
+        if (bench != null && away(self, bench) > YARD && strays.tidy(self)) {
+            return true;
+        }
+        if (bench != null && away(self, bench) > limit) {
             voyage.travel(self, new Itinerary.Waypoint(bench.x, bench.z), "la base");
             kit.voice().say(self, "Rentre a la base, puis : " + thought);
             return true;
@@ -218,9 +226,17 @@ final class Progression implements Behavior {
             kit.voice().say(self, thought);
             return true;
         }
+        if (homeward && workshop.begin(self, new Step.Return(Annex.WORKBENCH, 1))) {
+            kit.voice().say(self, "Rentre dans sa base, puis : " + thought);
+            return true;
+        }
         boolean climbing = homecoming.begin(self);
         kit.voice().say(self, (climbing ? "Remonte, puis : " : "Cherche une place, puis : ") + thought);
         return climbing;
+    }
+
+    private static double away(Self self, Vector3i place) {
+        return self.position().distance(place.x, place.y, place.z);
     }
 
     static String name(MaterialQuantity material) {

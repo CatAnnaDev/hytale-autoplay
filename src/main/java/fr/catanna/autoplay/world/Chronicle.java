@@ -87,8 +87,29 @@ public final class Chronicle {
         return tiers.getOrDefault(place, 1);
     }
 
-    public int tier(String kind) {
-        return places(kind).stream().mapToInt(this::tier).max().orElse(1);
+    public int rank(String kind) {
+        Vector3i seat = seat(kind);
+        return seat == null ? 1 : tier(seat);
+    }
+
+    public Vector3i seat(String kind) {
+        Vector3i best = null;
+        for (Vector3i place : places(kind)) {
+            if (based(place) && (best == null || tier(place) > tier(best)
+                || tier(place) == tier(best) && indoors(place) && !indoors(best))) {
+                best = place;
+            }
+        }
+        return best;
+    }
+
+    public Vector3i hearth() {
+        List<Vector3i> benches = places(FIRST_BENCH);
+        return deed.box() != null ? deed.box().min() : benches.isEmpty() ? null : benches.getFirst();
+    }
+
+    private boolean indoors(Vector3i place) {
+        return deed.box() != null && deed.box().contains(place.x, place.y, place.z, 0);
     }
 
     public void grade(Vector3i place, int tier) {
@@ -133,19 +154,6 @@ public final class Chronicle {
         for (Vector3i place : places(kind)) {
             double distance = from.distanceSquared(place.x, place.y, place.z);
             if (distance <= closest && tier(place) >= tier && fits.test(place)) {
-                best = place;
-                closest = distance;
-            }
-        }
-        return best;
-    }
-
-    public Vector3i home(String kind, int tier, Vector3dc from, double range) {
-        Vector3i best = null;
-        double closest = range * range;
-        for (Vector3i place : places(kind)) {
-            double distance = from.distanceSquared(place.x, place.y, place.z);
-            if (distance <= closest && tier(place) == tier && deed.home(place)) {
                 best = place;
                 closest = distance;
             }

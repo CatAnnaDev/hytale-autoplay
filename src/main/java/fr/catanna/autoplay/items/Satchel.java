@@ -73,6 +73,11 @@ public final class Satchel implements Supplies {
             && (formula.tier() > 1 || distance(formula.station()) <= ASTRAY || !carries(formula.station()));
     }
 
+    @Override
+    public boolean home() {
+        return stations.home(self);
+    }
+
     private boolean carries(String station) {
         ItemContainer inventory = of(self);
         for (short slot = 0; slot < inventory.getCapacity(); slot++) {

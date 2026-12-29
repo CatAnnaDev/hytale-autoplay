@@ -1,6 +1,8 @@
 package fr.catanna.autoplay.items;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertNull;
 
@@ -96,5 +98,14 @@ class SolverTest {
             assertInstanceOf(Step.Seek.class, plan("Pie").step()).material().getItemId());
         bag.put("Recipe_Pie", 1);
         assertNull(plan("Pie"));
+    }
+
+    @Test
+    void onlyTheThreePortableBenchesArePlacedAwayFromHome() {
+        assertFalse(new Step.Place("Bench_WorkBench", "Workbench").rooted());
+        assertFalse(new Step.Place("Bench_Furnace", "Furnace").rooted());
+        assertTrue(new Step.Place("Bench_Cooking", "Cookingbench").rooted());
+        assertTrue(new Step.Place("Bench_Weapon", "Weapon_Bench").rooted());
+        assertFalse(new Step.Place("Furniture_Crude_Chest_Small", "Workbench").rooted());
     }
 }

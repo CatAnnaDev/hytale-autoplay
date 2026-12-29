@@ -53,7 +53,7 @@ final class Homestead implements Behavior {
         this.heading = heading;
         architect = new Architect(kit);
         removal = new Removal(kit, stowage.chests());
-        renewal = new Renewal(kit, architect, removal, purveyor, strays);
+        renewal = new Renewal(kit, architect, removal, purveyor, strays, voyage);
     }
 
     @Override

@@ -21,6 +21,10 @@ public interface Supplies {
         return formula.tier() > 1 ? level(formula.station()) >= formula.tier() : placed(formula.station());
     }
 
+    default boolean home() {
+        return true;
+    }
+
     default boolean settled(String station) {
         return placed(station) || level(station) > 1;
     }

@@ -36,6 +36,7 @@ final class Archery {
     private final Body body;
     private final Marksman marksman;
     private final Magazine magazine = new Magazine();
+    private final Misfire misfire = new Misfire();
     private final Vector3d heading = new Vector3d();
     private Ref<EntityStore> target;
     private Launcher launcher;
@@ -58,8 +59,12 @@ final class Archery {
         return rushing ? Math.max(0, distance - NEAREST) / Math.max(SLOWEST_RUSH, closing) : Double.POSITIVE_INFINITY;
     }
 
+    boolean ready(Self self) {
+        return Quiver.ready(self) && !misfire.jammed(System.nanoTime());
+    }
+
     boolean outshoots(Self self, Foe foe, double distance, double damagePerSecond) {
-        Launcher best = Quiver.ready(self)
+        Launcher best = ready(self)
             ? Quiver.choose(self, foe.health(), Double.POSITIVE_INFINITY) : null;
         return best != null
             && quicker(best.killing(foe.health()), foe.health(), distance, damagePerSecond, drawn() > 0);
@@ -89,7 +94,7 @@ final class Archery {
 
     boolean shoot(float delta, Self self, Terrain terrain, Foe foe, boolean rushing) {
         loosed = null;
-        if (!foe.ref().isValid() || !Quiver.ready(self) || marksman.blocked(foe.ref())) {
+        if (!foe.ref().isValid() || !ready(self) || marksman.blocked(foe.ref())) {
             return false;
         }
         Vector3dc place = Performance.place(self, foe);
@@ -105,6 +110,7 @@ final class Archery {
         ProjectileConfig arrow = held == null ? null : arrow(held, launcher.repeats());
         if (arrow == null) {
             launcher = null;
+            magazine.empty();
             return false;
         }
         boolean aimed = marksman.aim(self, foe.ref(), arrow, heading);
@@ -113,6 +119,7 @@ final class Archery {
         } else {
             bend(delta, self, held, arrow, aimed);
         }
+        misfire.pass(delta, loosed != null, System.nanoTime());
         return true;
     }
 
@@ -120,7 +127,7 @@ final class Archery {
         long now = System.nanoTime();
         boolean lapsed = now - touchedAt > LAPSE_NANOS;
         if (lapsed) {
-            magazine.empty();
+            magazine.pause();
             drawn = 0;
             recovering = Math.max(0, recovering - (now - touchedAt) * 1e-9f);
         }

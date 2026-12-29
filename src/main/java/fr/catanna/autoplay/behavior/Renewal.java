@@ -5,6 +5,7 @@ import fr.catanna.autoplay.items.Goals;
 import fr.catanna.autoplay.items.Plan;
 import fr.catanna.autoplay.items.Planner;
 import fr.catanna.autoplay.items.Reserves;
+import fr.catanna.autoplay.motion.Itinerary;
 import fr.catanna.autoplay.world.Self;
 import org.joml.Vector3i;
 
@@ -16,18 +17,26 @@ final class Renewal {
     private final Removal removal;
     private final Purveyor purveyor;
     private final Strays strays;
+    private final Voyage voyage;
 
-    Renewal(Kit kit, Architect architect, Removal removal, Purveyor purveyor, Strays strays) {
+    Renewal(Kit kit, Architect architect, Removal removal, Purveyor purveyor, Strays strays, Voyage voyage) {
         this.kit = kit;
         this.architect = architect;
         this.removal = removal;
         this.purveyor = purveyor;
         this.strays = strays;
+        this.voyage = voyage;
     }
 
     Outcome pursue(Self self, Almanac almanac, Reserves reserves, int tier) {
         Vector3i surplus = removal.surplus(self);
-        if (surplus != null && removal.begin(self, surplus) || strays.visit(self)) {
+        if (surplus != null && removal.begin(self, surplus)) {
+            return Outcome.BUSY;
+        }
+        Vector3i camp = strays.camp(self);
+        if (camp != null) {
+            voyage.travel(self, new Itinerary.Waypoint(camp.x, camp.z), "un ancien camp");
+            kit.voice().say(self, "Va demonter un ancien camp");
             return Outcome.BUSY;
         }
         if (!Architect.due(kit.records().deed(), tier)) {

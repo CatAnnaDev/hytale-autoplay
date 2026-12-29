@@ -84,12 +84,16 @@ class ChronicleTest {
         chronicle.remember("Workbench", new Vector3i(3000, 64, 0));
         chronicle.grade(new Vector3i(3000, 64, 0), 2);
         Chronicle later = open();
-        assertEquals(2, later.tier("Workbench"));
+        assertEquals(1, later.rank("Workbench"));
+        assertEquals(new Vector3i(5, 64, 0), later.seat("Workbench"));
+        later.grade(new Vector3i(5, 64, 0), 3);
+        assertEquals(3, open().rank("Workbench"));
+        later.grade(new Vector3i(5, 64, 0), 1);
         assertEquals(new Vector3i(5, 64, 0), later.nearest("Workbench", new Vector3d(0, 64, 0), 200));
         assertEquals(new Vector3i(3000, 64, 0),
             later.nearest("Workbench", 2, new Vector3d(0, 64, 0), Double.POSITIVE_INFINITY));
         later.prune("Workbench", place -> place.x == 3000);
-        assertEquals(1, open().tier("Workbench"));
+        assertEquals(1, open().rank("Workbench"));
     }
 
     @Test

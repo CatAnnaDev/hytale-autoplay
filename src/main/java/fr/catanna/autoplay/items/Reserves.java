@@ -41,6 +41,11 @@ public record Reserves(Supplies bag, ToIntFunction<MaterialQuantity> chest, ToIn
         return bag.serves(formula);
     }
 
+    @Override
+    public boolean home() {
+        return bag.home();
+    }
+
     public List<Step.Gather> lacking(Step step) {
         List<Step.Gather> lacking = new ArrayList<>();
         switch (step) {
@@ -63,7 +68,7 @@ public record Reserves(Supplies bag, ToIntFunction<MaterialQuantity> chest, ToIn
             case Step.Hunt hunt -> {}
             case Step.Seek seek -> {}
             case Step.Return back -> {}
-            case Step.Place place -> {}
+            case Step.Place place -> place.inputs().forEach(input -> demand(input, input.getQuantity(), lacking));
         }
         return lacking;
     }

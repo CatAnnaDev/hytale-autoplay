@@ -59,26 +59,29 @@ final class Solver {
         if (!served && formula.tier() > 1 && supplies.settled(formula.station())) {
             return improve(formula.station(), reasons);
         }
+        String bench = served ? null : lore.stationItem(formula.station());
         if (!served && !shortfall.awaits(lacking)) {
-            String bench = lore.stationItem(formula.station());
             if (base != null || bench == null) {
                 return base;
             }
-            return supplies.owns(bench) ? new Step.Place(bench, formula.station()) : produce(bench, 1, reasons);
+            if (!supplies.owns(bench)) {
+                return produce(bench, 1, reasons);
+            }
         }
         if (!lacking.isEmpty()) {
             return obtain(lacking, reasons);
         }
-        if (!formula.smelts()) {
-            return finish(item, formula);
+        boolean fueled = formula.smelts() && lore.fueled(formula.station());
+        MaterialQuantity fuel = fueled ? Stoking.fuel(formula, times) : null;
+        int missing = fueled ? fuel.getQuantity() - supplies.count(fuel) : 0;
+        if (missing > 0) {
+            return obtain(new MaterialQuantity(null, Goals.WOOD, null, missing, null), missing, reasons);
         }
-        if (!lore.fueled(formula.station())) {
-            return new Step.Smelt(formula, times);
+        if (!served) {
+            return supplies.owns(bench) ? new Step.Place(bench, formula.station(), Step.scaled(formula, times, fuel))
+                : produce(bench, 1, reasons);
         }
-        MaterialQuantity fuel = Stoking.fuel(formula, times);
-        int missing = fuel.getQuantity() - supplies.count(fuel);
-        return missing > 0 ? obtain(new MaterialQuantity(null, Goals.WOOD, null, missing, null), missing, reasons)
-            : new Step.Smelt(formula, times);
+        return formula.smelts() ? new Step.Smelt(formula, times) : finish(item, formula);
     }
 
     private Step improve(String station, List<String> reasons) {

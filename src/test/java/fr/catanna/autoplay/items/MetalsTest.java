@@ -182,9 +182,9 @@ class MetalsTest {
     @Test
     void keepsAWorkshopThatIsCloseEnough() {
         bot.settle("Tannery", 1);
-        bot.place += 340;
+        bot.place += 780;
         assertTrue(bot.placed("Tannery"));
-        bot.place += 20;
+        bot.place += 40;
         assertFalse(bot.placed("Tannery"));
     }
 

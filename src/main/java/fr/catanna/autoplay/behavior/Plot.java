@@ -7,7 +7,6 @@ import fr.catanna.autoplay.world.Terrain;
 import org.joml.Vector3i;
 
 final class Plot {
-    private static final double HOME_RANGE = 350;
     private static final long SEARCH_NANOS = 5_000_000_000L;
 
     private final Kit kit;
@@ -30,12 +29,11 @@ final class Plot {
     }
 
     Vector3i upgraded(Self self, String station) {
-        int tier = kit.stations().level(self, station);
-        Vector3i home = kit.records().home(station, tier, self.position(), HOME_RANGE);
-        return home != null ? home : kit.stations().locate(self, station, tier);
+        kit.stations().level(self, station);
+        return kit.records().seat(station);
     }
 
-    Vector3i find(Self self) {
+    Vector3i find(Self self, boolean rooted) {
         if (System.nanoTime() - searchedAt < SEARCH_NANOS) {
             return null;
         }
@@ -49,7 +47,8 @@ final class Plot {
             for (int side = 0; side < 4; side++) {
                 int x = cell.x() + (side == 0 ? 2 : side == 1 ? -2 : 0);
                 int z = cell.z() + (side == 2 ? 2 : side == 3 ? -2 : 0);
-                if (!refusals.covers(x, cell.y(), z, now) && clear(x, cell.y(), z, cell.x(), cell.z())) {
+                if ((!rooted || kit.records().based(new Vector3i(x, cell.y(), z)))
+                    && !refusals.covers(x, cell.y(), z, now) && clear(x, cell.y(), z, cell.x(), cell.z())) {
                     chosen[0] = new Vector3i(x, cell.y(), z);
                     return true;
                 }

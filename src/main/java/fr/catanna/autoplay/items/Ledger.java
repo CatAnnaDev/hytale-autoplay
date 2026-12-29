@@ -16,6 +16,7 @@ public final class Ledger implements Supplies {
     private final Map<String, Boolean> placed = new HashMap<>();
     private final Map<String, Integer> levels = new HashMap<>();
     private final Map<Rank, Boolean> remote = new HashMap<>();
+    private final Map<Rank, Boolean> served = new HashMap<>();
 
     public Ledger(Supplies supplies) {
         this.supplies = supplies;
@@ -40,6 +41,16 @@ public final class Ledger implements Supplies {
     @Override
     public int level(String station) {
         return levels.computeIfAbsent(station, supplies::level);
+    }
+
+    @Override
+    public boolean serves(Formula formula) {
+        return served.computeIfAbsent(new Rank(formula.station(), formula.tier()), key -> supplies.serves(formula));
+    }
+
+    @Override
+    public boolean home() {
+        return supplies.home();
     }
 
     @Override

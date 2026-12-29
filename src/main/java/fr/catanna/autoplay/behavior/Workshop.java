@@ -48,7 +48,7 @@ final class Workshop implements Behavior {
 
     boolean begin(Self self, Step step) {
         legs = 0;
-        Vector3i found = step instanceof Step.Place ? plot.find(self) : bench(self, step);
+        Vector3i found = step instanceof Step.Place place ? plot.find(self, place.rooted()) : bench(self, step);
         if (found == null || !(step instanceof Step.Place) && !approach(self, found)) {
             return false;
         }

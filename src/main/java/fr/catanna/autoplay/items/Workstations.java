@@ -11,6 +11,8 @@ public interface Workstations {
         return locate(self, station, 1);
     }
 
+    boolean home(Self self);
+
     boolean place(Self self, String item, Vector3i target);
 
     boolean craft(Self self, Vector3i station, Formula formula);

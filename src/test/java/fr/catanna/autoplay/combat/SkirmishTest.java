@@ -75,6 +75,38 @@ class SkirmishTest {
     }
 
     @Test
+    void aDodgeNeverWastesTheLoadedBolts() {
+        Magazine magazine = new Magazine();
+        int shots = 0;
+        for (int tick = 1; tick <= 1000; tick++) {
+            if (tick % 180 == 0) {
+                magazine.pause();
+            }
+            if (magazine.tick(0.01f, 20, Double.POSITIVE_INFINITY) == Magazine.Act.FIRE) {
+                shots++;
+                magazine.fired();
+            }
+        }
+        assertTrue(shots >= 8, "only " + shots);
+    }
+
+    @Test
+    void aWeaponThatNeverFiresIsPutAsideForAWhile() {
+        Misfire misfire = new Misfire();
+        long now = 0;
+        for (int tick = 0; tick < 70; tick++) {
+            misfire.pass(0.1f, false, now += 100_000_000L);
+        }
+        assertFalse(misfire.jammed(now));
+        misfire.pass(0.1f, true, now += 100_000_000L);
+        for (int tick = 0; tick < 82; tick++) {
+            misfire.pass(0.1f, false, now += 100_000_000L);
+        }
+        assertTrue(misfire.jammed(now));
+        assertFalse(misfire.jammed(now + Misfire.REST_NANOS));
+    }
+
+    @Test
     void aimsAtTheHeadOnlyWhenItHoldsStill() {
         assertEquals(1.6, Marksman.height(1.6, 0, 1, 10, Marksman.CHEST));
         assertEquals(Marksman.CHEST, Marksman.height(1.6, 0, 5, 10, Marksman.CHEST));

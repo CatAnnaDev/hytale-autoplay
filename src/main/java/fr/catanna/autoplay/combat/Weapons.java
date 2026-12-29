@@ -9,7 +9,6 @@ import com.hypixel.hytale.server.core.modules.entitystats.asset.EntityStatType;
 import fr.catanna.autoplay.items.Belt;
 import fr.catanna.autoplay.items.Blades;
 import fr.catanna.autoplay.items.Style;
-import fr.catanna.autoplay.items.Quiver;
 import fr.catanna.autoplay.motion.Body;
 import fr.catanna.autoplay.motion.Breath;
 import fr.catanna.autoplay.world.Self;
@@ -155,7 +154,7 @@ public final class Weapons implements Combat {
 
     @Override
     public boolean shoots(Self self) {
-        return Quiver.ready(self);
+        return archery.ready(self);
     }
 
     @Override

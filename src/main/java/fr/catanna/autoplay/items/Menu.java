@@ -23,7 +23,8 @@ final class Menu {
     }
 
     Plan treat(Planner planner, Supplies supplies, double kitchen, double workbench) {
-        if (supplies.placed(KITCHEN) ? kitchen > ERRAND : workbench > NEAR || !supplies.owns(AFFLUENCE)) {
+        if (supplies.placed(KITCHEN) ? kitchen > ERRAND : workbench > NEAR || !supplies.owns(AFFLUENCE)
+            || !supplies.home()) {
             return null;
         }
         Plan meat = lacks(supplies, List.of(MEAT)) ? prepare(MEAT, planner, supplies) : null;

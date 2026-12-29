@@ -106,9 +106,13 @@ class PlannerTest {
         bag.put("Trunk", 4);
         assertEquals("Bench", assertInstanceOf(Step.Craft.class, plan().step()).formula().output());
         bag.putAll(Map.of("Trunk", 0, "Bench", 1));
-        assertEquals("Bench", assertInstanceOf(Step.Place.class, plan().step()).station());
+        assertGathers("Rock", 6);
+        bag.put("Rock", 6);
+        Step.Place place = assertInstanceOf(Step.Place.class, plan().step());
+        assertEquals("Bench", place.station());
+        assertEquals(6, place.inputs().getFirst().getQuantity());
         placed.add("Bench");
-        bag.put("Bench", 0);
+        bag.putAll(Map.of("Bench", 0, "Rock", 0));
         assertGathers("Rock", 6);
         placed.add("Furnace");
         assertGathers("Ore", 3);

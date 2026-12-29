@@ -38,7 +38,7 @@ final class Removal {
     }
 
     boolean begin(Self self, Vector3i target) {
-        if (Cargo.free(self) < ROOM || !errand.begin(self, target)) {
+        if (Chests.ITEM.equals(label(target)) && Cargo.free(self) < ROOM || !errand.begin(self, target)) {
             return false;
         }
         place = target;
@@ -60,8 +60,10 @@ final class Removal {
             if (kind.equals(Chests.ITEM) || places.stream().noneMatch(site -> box.contains(site.x, site.y, site.z, 0))) {
                 continue;
             }
+            int best = places.stream().filter(site -> box.contains(site.x, site.y, site.z, 0))
+                .mapToInt(records::tier).max().orElse(1);
             for (Vector3i site : places) {
-                if (!box.contains(site.x, site.y, site.z, 0) && records.based(site) && stands(site)
+                if (records.tier(site) <= best && !box.contains(site.x, site.y, site.z, 0) && records.based(site) && stands(site)
                     && self.position().distance(site.x, site.y, site.z) <= NEIGHBOURHOOD) {
                     return site;
                 }

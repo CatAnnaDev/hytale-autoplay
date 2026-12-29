@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "fr.catanna"
-version = "0.33.0"
+version = "0.33.2"
 
 val hytale = file("${System.getProperty("user.home")}/Library/Application Support/Hytale")
 val serverJar = hytale.resolve("install/release/package/game/latest/Server/HytaleServer.jar")
